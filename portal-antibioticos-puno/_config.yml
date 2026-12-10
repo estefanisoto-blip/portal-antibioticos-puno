@@ -1,0 +1,14 @@
+title: "Portal de Uso Racional de Antibióticos - Puno"
+description: "Guía comunitaria de salud y buenas prácticas farmacéuticas en Puno, Perú."
+baseurl: ""
+url: ""
+lang: es
+theme: minima
+
+header_pages:
+  - about.md
+  - guias.md
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
