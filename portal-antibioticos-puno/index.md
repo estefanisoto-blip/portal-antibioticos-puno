@@ -19,3 +19,8 @@ Bienvenido al portal informativo de orientación farmacéutica comunitaria. Nues
 {% for centro in site.data.centros_salud %}
 - **{{ centro.nombre }}** ({{ centro.zona }}) — Horario: {{ centro.horario }}
 {% endfor %}
+## Alertas Rápidas para la Población
+
+{% for alerta in site.data.alertas %}
+- **{{ alerta.titulo }}:** {{ alerta.detalle }}
+{% endfor %}
