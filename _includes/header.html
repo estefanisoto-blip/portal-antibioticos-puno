@@ -1,8 +1,13 @@
-<header class="site-header">
-  <div class="container">
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <nav class="site-nav">
+﻿<header class="oneflow-header">
+  <div class="oneflow-header-inner">
+    <a class="oneflow-brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/images/logo-puno.svg' | relative_url }}" alt="Logo Portal Puno" class="oneflow-logo-img">
+      <span class="oneflow-brand-title">Antibióticos Puno</span>
+    </a>
+    <nav class="oneflow-nav">
       <a href="{{ '/' | relative_url }}">Inicio</a>
+      <a href="#recomendaciones">Recomendaciones</a>
+      <a href="#centros-salud">Centros de Salud</a>
       <a href="{{ '/guias/' | relative_url }}">Guías</a>
       <a href="{{ '/about/' | relative_url }}">Acerca de</a>
     </nav>

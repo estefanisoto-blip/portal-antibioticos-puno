@@ -1,64 +1,173 @@
+﻿* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  line-height: 1.6;
   margin: 0;
-  color: #1f2937;
-  background-color: #f8fafc;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #eef4f6;
+  color: #1e293b;
+  line-height: 1.65;
 }
-
-.container {
-  max-width: 900px;
+.oneflow-header {
+  background-color: #e6f4f0;
+  border-bottom: 1px solid #cce3dd;
+  padding: 12px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+.oneflow-header-inner {
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 0 20px;
-}
-
-.site-header {
-  background-color: #0f4c81;
-  color: #ffffff;
-  padding: 16px 0;
-}
-
-.site-header .container {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  gap: 16px;
   flex-wrap: wrap;
 }
-
-.site-title {
-  color: #ffffff;
+.oneflow-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #155e75;
   font-weight: 700;
+  font-size: 1.05rem;
+}
+.oneflow-logo-img { width: 40px; height: 40px; border-radius: 10px; }
+.oneflow-nav { display: flex; gap: 20px; flex-wrap: wrap; }
+.oneflow-nav a {
+  color: #26738e;
   text-decoration: none;
-  font-size: 1.15rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
 }
+.oneflow-nav a:hover { background-color: #d1eae3; color: #0f3d52; }
 
-.site-nav a {
-  color: #e0f2fe;
-  text-decoration: none;
-  margin-left: 16px;
-  font-weight: 500;
-}
-
-.site-nav a:hover {
-  text-decoration: underline;
-}
-
-main.container {
-  background: #ffffff;
-  margin-top: 24px;
-  margin-bottom: 24px;
-  padding: 28px;
-  border-radius: 8px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
-}
-
-h1, h2, h3 {
-  color: #0f4c81;
-}
-
-.site-footer {
+.hero-banner {
+  background-size: cover;
+  background-position: center;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  padding: 16px 0;
-  color: #64748b;
-  font-size: 0.9rem;
+  padding: 56px 20px;
 }
+.hero-inner { max-width: 840px; color: #ffffff; }
+.hero-inner h1 {
+  margin: 0 0 12px;
+  font-size: 2.3rem;
+  color: #ffffff;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.45);
+}
+.hero-lead { margin: 0 0 26px; font-size: 1.15rem; color: #e2e8f0; }
+.hero-btn-group { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.hero-btn {
+  padding: 11px 20px;
+  border: 1.5px solid rgba(255,255,255,0.88);
+  border-radius: 6px;
+  background-color: rgba(15, 35, 48, 0.42);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.hero-btn:hover { background-color: #ffffff; color: #155e75; transform: translateY(-2px); }
+
+.notice-banner {
+  background-color: #b54837;
+  color: #fff8f5;
+  padding: 18px 24px;
+  text-align: center;
+}
+.notice-inner { max-width: 900px; margin: 0 auto; }
+.notice-inner p { margin: 0 0 10px; font-size: 0.94rem; }
+.btn-amber {
+  background-color: #d9822b;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn-amber:hover { background-color: #c26f1d; }
+
+.page-content { max-width: 980px; margin: 30px auto; padding: 0 20px; }
+.info-card {
+  background-color: #ffffff;
+  border: 1px solid #dbe7ec;
+  border-radius: 12px;
+  padding: 26px 30px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 14px rgba(15, 45, 65, 0.06);
+}
+.card-with-media { display: flex; gap: 22px; align-items: flex-start; flex-wrap: wrap; }
+.card-thumb { width: 96px; height: 96px; flex-shrink: 0; border-radius: 16px; }
+.card-body-flex { flex: 1; min-width: 240px; }
+.info-card h2 { margin-top: 0; color: #155e75; }
+.ordered-list li, .bullet-list li { margin-bottom: 8px; }
+
+.card-buttons { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
+.btn-teal {
+  background: linear-gradient(135deg, #155e75, #0e7490);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(21,94,117,0.25);
+}
+.btn-teal:hover { filter: brightness(1.08); }
+.btn-teal-outline {
+  background-color: #ffffff;
+  color: #155e75;
+  border: 1.5px solid #155e75;
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.btn-teal-outline:hover { background-color: #eef6f8; }
+
+.filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 14px; }
+.chip-btn {
+  background-color: #e6f4f0;
+  color: #155e75;
+  border: 1px solid #b8d8cf;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.chip-btn:hover { background-color: #155e75; color: #ffffff; }
+
+.modal-backdrop[hidden] { display: none; }
+.modal-backdrop {
+  position: fixed; inset: 0; background: rgba(15,23,42,0.65);
+  display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 100;
+}
+.modal-box { background: #fff; border-radius: 12px; max-width: 520px; width: 100%; overflow: hidden; }
+.modal-header {
+  background: #e6f4f0; padding: 14px 20px; display: flex;
+  justify-content: space-between; align-items: center;
+}
+.modal-header h2 { margin: 0; font-size: 1.15rem; color: #155e75; }
+.modal-close-btn { background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+.modal-body { padding: 18px 22px; }
+.modal-footer { padding: 12px 20px; background: #f8fafc; display: flex; justify-content: flex-end; gap: 10px; }
+.btn-modal-close { background: #e2e8f0; border: none; padding: 8px 14px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+
+.oneflow-footer {
+  background-color: #163242; color: #cbd5e1; text-align: center; padding: 24px 16px; margin-top: 40px;
+}
+.oneflow-footer-title { margin: 0 0 4px; font-weight: 600; color: #ffffff; }
+.oneflow-footer-note { margin: 0; font-size: 0.85rem; color: #94a3b8; }

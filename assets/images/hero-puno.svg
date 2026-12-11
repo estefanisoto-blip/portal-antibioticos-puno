@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" width="1440" height="560" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4965"/>
+      <stop offset="60%" stop-color="#2c6e91"/>
+      <stop offset="100%" stop-color="#5fa8d3"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d5c7a"/>
+      <stop offset="100%" stop-color="#0f2f40"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="560" fill="url(#sky)"/>
+  <circle cx="1140" cy="115" r="54" fill="#f6bd60" opacity="0.28"/>
+  <polygon points="0,335 260,235 540,320 860,230 1180,310 1440,245 1440,360 0,360" fill="#274c5e" opacity="0.85"/>
+  <rect y="355" width="1440" height="205" fill="url(#lake)"/>
+  <line x1="180" y1="405" x2="460" y2="405" stroke="#90e0ef" stroke-width="2" opacity="0.3"/>
+  <line x1="740" y1="445" x2="1080" y2="445" stroke="#90e0ef" stroke-width="2" opacity="0.25"/>
+  <rect width="1440" height="560" fill="#0d1f29" opacity="0.5"/>
+</svg>

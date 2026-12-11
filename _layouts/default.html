@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -8,9 +8,60 @@
 </head>
 <body>
   {% include header.html %}
-  <main class="container">
-    {{ content }}
-  </main>
-  {% include footer.html %}
+  {{ content }}
+  <footer class="oneflow-footer">
+    <p class="oneflow-footer-title">{{ site.title }} — Puno, Perú</p>
+    <p class="oneflow-footer-note">Material educativo comunitario. Consulta siempre con un médico o químico farmacéutico.</p>
+  </footer>
+
+  <div id="modal-guia-rapida" class="modal-backdrop" hidden>
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2>Reglas de Oro del Uso de Antibióticos</h2>
+        <button type="button" class="modal-close-btn" onclick="cerrarModalGuia()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <ol class="ordered-list">
+          <li><strong>Diagnóstico médico previo:</strong> Nunca pidas antibióticos sin receta.</li>
+          <li><strong>No curan gripe ni resfriado:</strong> Solo eliminan bacterias, no virus.</li>
+          <li><strong>Completa los días indicados:</strong> Evita que las bacterias se vuelvan resistentes.</li>
+        </ol>
+      </div>
+      <div class="modal-footer">
+        <a class="btn-teal" href="{{ '/guias/' | relative_url }}">Ir a Guías</a>
+        <button type="button" class="btn-modal-close" onclick="cerrarModalGuia()">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function aceptarConsentimientoPortal() {
+      var banner = document.getElementById('aviso-consentimiento');
+      if (banner) banner.style.display = 'none';
+      try { localStorage.setItem('portal_puno_ok', '1'); } catch (e) {}
+    }
+    function abrirModalGuia() {
+      var m = document.getElementById('modal-guia-rapida');
+      if (m) m.hidden = false;
+    }
+    function cerrarModalGuia() {
+      var m = document.getElementById('modal-guia-rapida');
+      if (m) m.hidden = true;
+    }
+    function filtrarCentrosSalud(texto) {
+      var q = (texto || '').toLowerCase();
+      document.querySelectorAll('#lista-centros-salud li').forEach(function (li) {
+        li.style.display = (!q || li.textContent.toLowerCase().indexOf(q) !== -1) ? '' : 'none';
+      });
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+      try {
+        if (localStorage.getItem('portal_puno_ok') === '1') {
+          var b = document.getElementById('aviso-consentimiento');
+          if (b) b.style.display = 'none';
+        }
+      } catch (e) {}
+    });
+  </script>
 </body>
 </html>
