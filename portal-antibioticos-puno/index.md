@@ -5,7 +5,7 @@ title: Inicio
 
 # Uso Racional de Antibióticos en la Comunidad — Puno
 
-Bienvenido al portal informativo de orientación farmacéutica comunitaria. Nuestro objetivo es promover el consumo responsable de medicamentos y prevenir la resistencia antimicrobiana en nuestra región.
+Portal informativo orientado a familias y estudiantes de **Puno** para prevenir la resistencia a los antibióticos y fomentar la consulta médica responsable.
 
 ## Recomendaciones Clave
 
